@@ -1,0 +1,23 @@
+{
+  "name": "task4",
+  "version": "1.0.0",
+  "description": "isma mene Graph Form bnaya jis k title mene Capital Wealth deya hy.\r iska andr mene ak content bnaya .\r jis k andr mene 8 anchor tag bnay.\r or h1 , h2 tag k use keya hy.\r span tag use keya hy.\r har content ko mene alg class di hy.\r html or Css code sy pura Graph bnaya hy.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Moeezkhan-bit/Task4.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Moeezkhan-bit/Task4/issues"
+  },
+  "homepage": "https://github.com/Moeezkhan-bit/Task4#readme",
+  "devDependencies": {
+    "tailwindcss": "^4.1.16"
+  }
+}
